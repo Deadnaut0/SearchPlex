@@ -1,0 +1,33 @@
+Cybersecurity Fundamentals
+
+Cybersecurity is the practice of protecting computer systems from unauthorized access and data theft. In an increasingly connected world, cybersecurity is critical for protecting sensitive information.
+
+Types of Threats:
+- Malware: Viruses, trojans, ransomware designed to harm systems
+- Phishing: Deceptive emails trying to trick users into revealing credentials
+- DDoS Attacks: Overwhelming servers with traffic to cause outages
+- SQL Injection: Inserting malicious code into database queries
+- Man-in-the-Middle Attacks: Intercepting communications between parties
+
+Security Best Practices:
+- Use strong, unique passwords for different accounts
+- Enable two-factor authentication (2FA) wherever possible
+- Keep software and systems updated with security patches
+- Use antivirus and firewall protection
+- Encrypt sensitive data both in transit and at rest
+- Regular backups of critical data
+
+Cybersecurity Roles:
+- Security Analyst: Monitors systems for threats
+- Penetration Tester: Authorized testing to find vulnerabilities
+- Security Architect: Designs secure systems
+- Incident Response: Handles security breaches
+
+Compliance Standards:
+- GDPR: European data protection regulation
+- HIPAA: Healthcare data protection in the USA
+- PCI DSS: Standards for credit card data protection
+- ISO 27001: International security management standards
+
+Future of Cybersecurity:
+Zero Trust Model emphasizes verifying every access request regardless of location. AI and machine learning are increasingly used to detect anomalies and threats in real-time.

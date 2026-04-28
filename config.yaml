@@ -1,0 +1,64 @@
+# SearchPlex Configuration
+
+# Text Search Settings
+TEXT_SEARCH:
+  CLASSIC:
+    MAX_RESULTS: 10
+    MIN_SIMILARITY: 0.0
+    STOPWORDS: english
+  WHOOSH:
+    INDEX_DIR: whoosh_index
+    MAX_DOCUMENTS: 10
+    AUTO_INDEX: true
+
+# Image Search Settings
+IMAGE_SEARCH:
+  CLASSIC:
+    MAX_RESULTS: 10
+    HISTOGRAM_BINS: 8
+    EDGE_THRESHOLD_LOW: 100
+    EDGE_THRESHOLD_HIGH: 200
+  SEMANTIC:
+    MAX_RESULTS: 10
+    ENABLE_ADVANCED_FEATURES: true
+  SAMPLE_DIR: sample_images
+  PREVIEW_SIZE: 400
+
+# Audio Search Settings
+AUDIO_SEARCH:
+  CLASSIC:
+    MAX_RESULTS: 10
+    USE_LIBROSA: true
+    MFCC_N: 13
+  SEMANTIC:
+    MAX_RESULTS: 10
+    ENABLE_ADVANCED_FEATURES: true
+  SAMPLE_DIR: sample_audios
+  SUPPORTED_FORMATS:
+    - .mp3
+    - .wav
+    - .flac
+    - .ogg
+
+# Interface Settings
+INTERFACE:
+  WINDOW_WIDTH: 1200
+  WINDOW_HEIGHT: 800
+  TITLE: "🔍 SearchPlex - Multi-Modal Search Engine"
+  PRIMARY_COLOR: "#3498db"
+  BACKGROUND_COLOR: "#f5f5f5"
+  TEXT_COLOR: "#2c3e50"
+  BORDER_COLOR: "#bdc3c7"
+  FONT_NAME: "Arial"
+  FONT_SIZE_TITLE: 24
+  FONT_SIZE_LABEL: 11
+  FONT_SIZE_CONTENT: 10
+  THEME: "light"
+  SHOW_SIMILARITY_SCORES: true
+
+# Logging
+LOGGING:
+  ENABLED: true
+  LEVEL: INFO
+  FORMAT: "[%(asctime)s] %(levelname)s: %(message)s"
+  FILE: searchplex.log

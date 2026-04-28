@@ -1,0 +1,27 @@
+Cloud Computing and Infrastructure
+
+Cloud computing has transformed how organizations deploy and manage applications. Instead of maintaining physical servers, companies can leverage cloud providers to scale resources on demand.
+
+Major Cloud Providers:
+- Amazon Web Services (AWS): Market leader with comprehensive services
+- Microsoft Azure: Enterprise-focused with strong Windows integration
+- Google Cloud Platform (GCP): Strong in data analytics and machine learning
+- IBM Cloud and Oracle Cloud: For enterprise solutions
+
+Cloud Services Models:
+- IaaS (Infrastructure as a Service): Virtual machines, storage, networking
+- PaaS (Platform as a Service): Managed environments for development
+- SaaS (Software as a Service): Cloud-based applications accessible via browser
+
+Cloud Benefits:
+- Cost efficiency: Pay only for what you use
+- Scalability: Easily adjust resources based on demand
+- Reliability: Redundancy and backup mechanisms
+- Accessibility: Access from anywhere with internet connection
+- Security: Managed by providers with compliance certifications
+
+Containerization with Docker:
+Docker allows packaging applications with dependencies into containers that run consistently across environments. Kubernetes orchestrates these containers at scale.
+
+Migration to Cloud:
+Organizations must plan their cloud migration strategy carefully, considering legacy systems, data transfer, security, and compliance requirements.
